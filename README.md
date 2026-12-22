@@ -1,4 +1,4 @@
-"""
+
 hetero-kg-unlearning
 --------------------
 Zero-dependency Python 3 prototype for:
@@ -10,4 +10,4 @@ Zero-dependency Python 3 prototype for:
 
 Usage:
     python hetero_kg_unlearning.py
-"""
+
